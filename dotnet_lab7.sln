@@ -10,6 +10,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interface", "Interface\Inte
 		{5A7E78A2-74B3-46F7-A614-6B3CAEF6DF7B} = {5A7E78A2-74B3-46F7-A614-6B3CAEF6DF7B}
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinFormsControlLibraryJournal", "WinFormsControlLibraryJournal\WinFormsControlLibraryJournal.csproj", "{AE74C79A-B0D3-441C-A9AD-AA63A8B6C801}"
+	ProjectSection(ProjectDependencies) = postProject
+		{5A7E78A2-74B3-46F7-A614-6B3CAEF6DF7B} = {5A7E78A2-74B3-46F7-A614-6B3CAEF6DF7B}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,6 +29,10 @@ Global
 		{3CB0AA28-1E87-455C-93B3-CC85F7273877}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3CB0AA28-1E87-455C-93B3-CC85F7273877}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3CB0AA28-1E87-455C-93B3-CC85F7273877}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE74C79A-B0D3-441C-A9AD-AA63A8B6C801}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE74C79A-B0D3-441C-A9AD-AA63A8B6C801}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE74C79A-B0D3-441C-A9AD-AA63A8B6C801}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE74C79A-B0D3-441C-A9AD-AA63A8B6C801}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
