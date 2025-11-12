@@ -33,7 +33,21 @@ public partial class UserControlPlan : UserControl
 		this.textBoxClass.Text = this.Plan.Class.ToString();
 		this.textBoxMark.Text = this.Plan.Mark.ToString();
 		this.textBoxStudent.Text = this.Plan.Student.ToString();
+
+		this.textBoxMark.BackColor = MarkToColour(this.Plan.Mark.Value);
 	}
+
+	private static Color MarkToColour (Electives.Mark.Type mark) => mark switch
+	{
+		Electives.Mark.Type.None => Color.White,
+		Electives.Mark.Type.Skip => Color.Gray,
+		Electives.Mark.Type.Two => Color.Red,
+		Electives.Mark.Type.Three => Color.Yellow,
+		Electives.Mark.Type.Four => Color.GreenYellow,
+		Electives.Mark.Type.Five => Color.Green,
+		Electives.Mark.Type.Extra => Color.LightGreen,
+		_ => throw new NotImplementedException("Unknown mark")
+	};
 
 	/// <summary>
 	/// Геттер/сеттер выделения пункта
