@@ -61,7 +61,7 @@
 			// splitContainerTopBottom.Panel2
 			// 
 			this.splitContainerTopBottom.Panel2.Controls.Add(this.splitContainerLeftRight);
-			this.splitContainerTopBottom.Size = new Size(792, 68);
+			this.splitContainerTopBottom.Size = new Size(786, 68);
 			this.splitContainerTopBottom.SplitterDistance = 30;
 			this.splitContainerTopBottom.TabIndex = 0;
 			// 
@@ -71,7 +71,7 @@
 			this.textBoxStudent.Location = new Point(59, 3);
 			this.textBoxStudent.Name = "textBoxStudent";
 			this.textBoxStudent.ReadOnly = true;
-			this.textBoxStudent.Size = new Size(730, 23);
+			this.textBoxStudent.Size = new Size(724, 23);
 			this.textBoxStudent.TabIndex = 1;
 			// 
 			// labelStudent
@@ -99,8 +99,8 @@
 			this.splitContainerLeftRight.Panel2.Controls.Add(this.textBoxMark);
 			this.splitContainerLeftRight.Panel2.Controls.Add(this.labelMark);
 			this.splitContainerLeftRight.Panel2.Controls.Add(this.buttonDelete);
-			this.splitContainerLeftRight.Size = new Size(792, 34);
-			this.splitContainerLeftRight.SplitterDistance = 549;
+			this.splitContainerLeftRight.Size = new Size(786, 34);
+			this.splitContainerLeftRight.SplitterDistance = 543;
 			this.splitContainerLeftRight.TabIndex = 0;
 			// 
 			// labelClass
@@ -117,7 +117,7 @@
 			this.textBoxClass.Location = new Point(59, 4);
 			this.textBoxClass.Name = "textBoxClass";
 			this.textBoxClass.ReadOnly = true;
-			this.textBoxClass.Size = new Size(487, 23);
+			this.textBoxClass.Size = new Size(481, 23);
 			this.textBoxClass.TabIndex = 0;
 			// 
 			// textBoxMark
@@ -153,7 +153,7 @@
 			this.AutoScaleMode = AutoScaleMode.Font;
 			this.Controls.Add(this.splitContainerTopBottom);
 			this.Name = "UserControlPlan";
-			this.Size = new Size(792, 68);
+			this.Size = new Size(786, 68);
 			this.Load += this.UserControlPlan_Load;
 			this.MouseClick += this.UserControlPlan_MouseClick;
 			this.splitContainerTopBottom.Panel1.ResumeLayout(false);
