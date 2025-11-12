@@ -255,6 +255,7 @@
 			// 
 			// tabPagePlans
 			// 
+			this.tabPagePlans.AutoScroll = true;
 			this.tabPagePlans.Location = new Point(4, 24);
 			this.tabPagePlans.Name = "tabPagePlans";
 			this.tabPagePlans.Padding = new Padding(3);
