@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Electives\Electives.csproj" />
+    <ProjectReference Include="..\WinFormsControlLibraryJournal\WinFormsControlLibraryJournal.csproj" />
   </ItemGroup>
 
 </Project>
