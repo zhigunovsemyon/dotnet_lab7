@@ -22,7 +22,6 @@ public partial class FormPlan : Form
 	}
 
 	/// <summary> Конструктор </summary>
-	/// <param name="plan">Редактируемый план</param>
 	public FormPlan ()
 	{
 		this.InitializeComponent();
@@ -37,6 +36,11 @@ public partial class FormPlan : Form
 		}
 	}
 
+	/// <summary> Удаление некорректных записей о студентах и предметах </summary>
+	/// <param name="sender"> Студент или предмет </param>
+	/// <param name="e"></param>
+	/// <exception cref="ArgumentNullException">Если sender null</exception>
+	/// <exception cref="InvalidDataException">Если sender не является корректным типом</exception>
 	private void RemoveInvalidItem (object? sender, EventArgs e)
 	{
 		var cbox = sender switch
@@ -51,6 +55,11 @@ public partial class FormPlan : Form
 		cbox.Items.Remove(sender);
 	}
 
+	/// <summary> Добавление новых записей о студентах и предметах </summary>
+	/// <param name="sender"> Студент или предмет </param>
+	/// <param name="e"></param>
+	/// <exception cref="ArgumentNullException">Если sender null</exception>
+	/// <exception cref="InvalidDataException">Если sender не является корректным типом</exception>
 	private void AddPossibleItem(object? sender, EventArgs e)
 	{
 		var cbox = sender switch
@@ -60,6 +69,7 @@ public partial class FormPlan : Form
 			null => throw new ArgumentNullException("AddPossibleItem: sender is null"),
 			_ => throw new InvalidDataException("AddPossibleItem: sender is unknown type")
 		};
+
 		cbox.Items.Add(sender);
 	}
 
