@@ -27,86 +27,34 @@
 		/// </summary>
 		private void InitializeComponent ()
 		{
-			this.splitContainerTopBottom = new SplitContainer();
 			this.textBoxStudent = new TextBox();
-			this.labelStudent = new Label();
-			this.splitContainerLeftRight = new SplitContainer();
 			this.labelClass = new Label();
 			this.textBoxClass = new TextBox();
 			this.textBoxMark = new TextBox();
 			this.labelMark = new Label();
 			this.buttonDelete = new Button();
-			((System.ComponentModel.ISupportInitialize)this.splitContainerTopBottom).BeginInit();
-			this.splitContainerTopBottom.Panel1.SuspendLayout();
-			this.splitContainerTopBottom.Panel2.SuspendLayout();
-			this.splitContainerTopBottom.SuspendLayout();
-			((System.ComponentModel.ISupportInitialize)this.splitContainerLeftRight).BeginInit();
-			this.splitContainerLeftRight.Panel1.SuspendLayout();
-			this.splitContainerLeftRight.Panel2.SuspendLayout();
-			this.splitContainerLeftRight.SuspendLayout();
+			this.labelStudent = new Label();
+			this.tableLayoutPanel1 = new TableLayoutPanel();
+			this.tableLayoutPanel2 = new TableLayoutPanel();
+			this.tableLayoutPanel3 = new TableLayoutPanel();
+			this.tableLayoutPanel1.SuspendLayout();
+			this.tableLayoutPanel2.SuspendLayout();
+			this.tableLayoutPanel3.SuspendLayout();
 			this.SuspendLayout();
-			// 
-			// splitContainerTopBottom
-			// 
-			this.splitContainerTopBottom.Dock = DockStyle.Fill;
-			this.splitContainerTopBottom.Location = new Point(0, 0);
-			this.splitContainerTopBottom.Name = "splitContainerTopBottom";
-			this.splitContainerTopBottom.Orientation = Orientation.Horizontal;
-			// 
-			// splitContainerTopBottom.Panel1
-			// 
-			this.splitContainerTopBottom.Panel1.Controls.Add(this.textBoxStudent);
-			this.splitContainerTopBottom.Panel1.Controls.Add(this.labelStudent);
-			// 
-			// splitContainerTopBottom.Panel2
-			// 
-			this.splitContainerTopBottom.Panel2.Controls.Add(this.splitContainerLeftRight);
-			this.splitContainerTopBottom.Size = new Size(786, 68);
-			this.splitContainerTopBottom.SplitterDistance = 30;
-			this.splitContainerTopBottom.TabIndex = 0;
 			// 
 			// textBoxStudent
 			// 
-			this.textBoxStudent.Anchor = AnchorStyles.Right;
-			this.textBoxStudent.Location = new Point(59, 3);
+			this.textBoxStudent.Dock = DockStyle.Fill;
+			this.textBoxStudent.Location = new Point(66, 3);
 			this.textBoxStudent.Name = "textBoxStudent";
 			this.textBoxStudent.ReadOnly = true;
-			this.textBoxStudent.Size = new Size(724, 23);
+			this.textBoxStudent.Size = new Size(525, 23);
 			this.textBoxStudent.TabIndex = 1;
-			// 
-			// labelStudent
-			// 
-			this.labelStudent.AutoSize = true;
-			this.labelStudent.Location = new Point(8, 3);
-			this.labelStudent.Name = "labelStudent";
-			this.labelStudent.Size = new Size(50, 15);
-			this.labelStudent.TabIndex = 0;
-			this.labelStudent.Text = "Студент";
-			// 
-			// splitContainerLeftRight
-			// 
-			this.splitContainerLeftRight.Dock = DockStyle.Fill;
-			this.splitContainerLeftRight.Location = new Point(0, 0);
-			this.splitContainerLeftRight.Name = "splitContainerLeftRight";
-			// 
-			// splitContainerLeftRight.Panel1
-			// 
-			this.splitContainerLeftRight.Panel1.Controls.Add(this.labelClass);
-			this.splitContainerLeftRight.Panel1.Controls.Add(this.textBoxClass);
-			// 
-			// splitContainerLeftRight.Panel2
-			// 
-			this.splitContainerLeftRight.Panel2.Controls.Add(this.textBoxMark);
-			this.splitContainerLeftRight.Panel2.Controls.Add(this.labelMark);
-			this.splitContainerLeftRight.Panel2.Controls.Add(this.buttonDelete);
-			this.splitContainerLeftRight.Size = new Size(786, 34);
-			this.splitContainerLeftRight.SplitterDistance = 543;
-			this.splitContainerLeftRight.TabIndex = 0;
 			// 
 			// labelClass
 			// 
 			this.labelClass.AutoSize = true;
-			this.labelClass.Location = new Point(3, 4);
+			this.labelClass.Location = new Point(3, 0);
 			this.labelClass.Name = "labelClass";
 			this.labelClass.Size = new Size(55, 15);
 			this.labelClass.TabIndex = 2;
@@ -114,24 +62,26 @@
 			// 
 			// textBoxClass
 			// 
-			this.textBoxClass.Location = new Point(59, 4);
+			this.textBoxClass.Dock = DockStyle.Fill;
+			this.textBoxClass.Location = new Point(64, 3);
 			this.textBoxClass.Name = "textBoxClass";
 			this.textBoxClass.ReadOnly = true;
-			this.textBoxClass.Size = new Size(481, 23);
+			this.textBoxClass.Size = new Size(336, 23);
 			this.textBoxClass.TabIndex = 0;
 			// 
 			// textBoxMark
 			// 
-			this.textBoxMark.Location = new Point(59, 3);
+			this.textBoxMark.Dock = DockStyle.Fill;
+			this.textBoxMark.Location = new Point(461, 3);
 			this.textBoxMark.Name = "textBoxMark";
 			this.textBoxMark.ReadOnly = true;
-			this.textBoxMark.Size = new Size(98, 23);
+			this.textBoxMark.Size = new Size(60, 23);
 			this.textBoxMark.TabIndex = 2;
 			// 
 			// labelMark
 			// 
 			this.labelMark.AutoSize = true;
-			this.labelMark.Location = new Point(5, 3);
+			this.labelMark.Location = new Point(406, 0);
 			this.labelMark.Name = "labelMark";
 			this.labelMark.Size = new Size(48, 15);
 			this.labelMark.TabIndex = 1;
@@ -139,47 +89,102 @@
 			// 
 			// buttonDelete
 			// 
-			this.buttonDelete.Location = new Point(161, 4);
+			this.buttonDelete.Location = new Point(527, 3);
 			this.buttonDelete.Name = "buttonDelete";
-			this.buttonDelete.Size = new Size(75, 23);
+			this.buttonDelete.Size = new Size(64, 22);
 			this.buttonDelete.TabIndex = 0;
 			this.buttonDelete.Text = "Удалить";
 			this.buttonDelete.UseVisualStyleBackColor = true;
 			this.buttonDelete.Click += this.buttonDelete_Click;
 			// 
+			// labelStudent
+			// 
+			this.labelStudent.AutoSize = true;
+			this.labelStudent.Dock = DockStyle.Fill;
+			this.labelStudent.Location = new Point(3, 0);
+			this.labelStudent.Name = "labelStudent";
+			this.labelStudent.Size = new Size(57, 29);
+			this.labelStudent.TabIndex = 0;
+			this.labelStudent.Text = "Студент";
+			// 
+			// tableLayoutPanel1
+			// 
+			this.tableLayoutPanel1.ColumnCount = 1;
+			this.tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50F));
+			this.tableLayoutPanel1.Controls.Add(this.tableLayoutPanel2, 0, 0);
+			this.tableLayoutPanel1.Controls.Add(this.tableLayoutPanel3, 0, 1);
+			this.tableLayoutPanel1.Dock = DockStyle.Fill;
+			this.tableLayoutPanel1.Location = new Point(0, 0);
+			this.tableLayoutPanel1.Name = "tableLayoutPanel1";
+			this.tableLayoutPanel1.RowCount = 2;
+			this.tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 50.9803925F));
+			this.tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 49.0196075F));
+			this.tableLayoutPanel1.Size = new Size(600, 69);
+			this.tableLayoutPanel1.TabIndex = 3;
+			// 
+			// tableLayoutPanel2
+			// 
+			this.tableLayoutPanel2.ColumnCount = 2;
+			this.tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10.606061F));
+			this.tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 89.3939362F));
+			this.tableLayoutPanel2.Controls.Add(this.labelStudent, 0, 0);
+			this.tableLayoutPanel2.Controls.Add(this.textBoxStudent, 1, 0);
+			this.tableLayoutPanel2.Dock = DockStyle.Fill;
+			this.tableLayoutPanel2.Location = new Point(3, 3);
+			this.tableLayoutPanel2.Name = "tableLayoutPanel2";
+			this.tableLayoutPanel2.RowCount = 1;
+			this.tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+			this.tableLayoutPanel2.Size = new Size(594, 29);
+			this.tableLayoutPanel2.TabIndex = 0;
+			// 
+			// tableLayoutPanel3
+			// 
+			this.tableLayoutPanel3.ColumnCount = 5;
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 15.1364765F));
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 84.8635254F));
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 55F));
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 66F));
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 69F));
+			this.tableLayoutPanel3.Controls.Add(this.buttonDelete, 4, 0);
+			this.tableLayoutPanel3.Controls.Add(this.textBoxMark, 3, 0);
+			this.tableLayoutPanel3.Controls.Add(this.textBoxClass, 1, 0);
+			this.tableLayoutPanel3.Controls.Add(this.labelMark, 2, 0);
+			this.tableLayoutPanel3.Controls.Add(this.labelClass, 0, 0);
+			this.tableLayoutPanel3.Dock = DockStyle.Fill;
+			this.tableLayoutPanel3.Location = new Point(3, 38);
+			this.tableLayoutPanel3.Name = "tableLayoutPanel3";
+			this.tableLayoutPanel3.RowCount = 1;
+			this.tableLayoutPanel3.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+			this.tableLayoutPanel3.Size = new Size(594, 28);
+			this.tableLayoutPanel3.TabIndex = 1;
+			// 
 			// UserControlPlan
 			// 
 			this.AutoScaleDimensions = new SizeF(7F, 15F);
 			this.AutoScaleMode = AutoScaleMode.Font;
-			this.Controls.Add(this.splitContainerTopBottom);
+			this.Controls.Add(this.tableLayoutPanel1);
 			this.Name = "UserControlPlan";
-			this.Size = new Size(786, 68);
+			this.Size = new Size(600, 69);
 			this.Load += this.UserControlPlan_Load;
-			this.MouseClick += this.UserControlPlan_MouseClick;
-			this.splitContainerTopBottom.Panel1.ResumeLayout(false);
-			this.splitContainerTopBottom.Panel1.PerformLayout();
-			this.splitContainerTopBottom.Panel2.ResumeLayout(false);
-			((System.ComponentModel.ISupportInitialize)this.splitContainerTopBottom).EndInit();
-			this.splitContainerTopBottom.ResumeLayout(false);
-			this.splitContainerLeftRight.Panel1.ResumeLayout(false);
-			this.splitContainerLeftRight.Panel1.PerformLayout();
-			this.splitContainerLeftRight.Panel2.ResumeLayout(false);
-			this.splitContainerLeftRight.Panel2.PerformLayout();
-			((System.ComponentModel.ISupportInitialize)this.splitContainerLeftRight).EndInit();
-			this.splitContainerLeftRight.ResumeLayout(false);
+			this.Click += this.UserControlPlan_Click;
+			this.tableLayoutPanel1.ResumeLayout(false);
+			this.tableLayoutPanel2.ResumeLayout(false);
+			this.tableLayoutPanel2.PerformLayout();
+			this.tableLayoutPanel3.ResumeLayout(false);
+			this.tableLayoutPanel3.PerformLayout();
 			this.ResumeLayout(false);
 		}
 
 		#endregion
-
-		private SplitContainer splitContainerTopBottom;
 		private TextBox textBoxStudent;
-		private Label labelStudent;
-		private SplitContainer splitContainerLeftRight;
 		private TextBox textBoxMark;
 		private Label labelMark;
 		private Button buttonDelete;
 		private Label labelClass;
 		private TextBox textBoxClass;
+		private Label labelStudent;
+		private TableLayoutPanel tableLayoutPanel1;
+		private TableLayoutPanel tableLayoutPanel2;
+		private TableLayoutPanel tableLayoutPanel3;
 	}
 }

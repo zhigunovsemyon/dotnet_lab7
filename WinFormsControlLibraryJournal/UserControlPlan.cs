@@ -22,7 +22,7 @@ public partial class UserControlPlan : UserControl
 	private bool _selected = false;
 
 	/// <summary> Обработка нажатия по элементу </summary>
-	private void UserControlPlan_MouseClick (object sender, MouseEventArgs e) => this.Selected = true;
+	private void UserControlPlan_Click (object sender, EventArgs e) => this.Selected = true;
 
 	/// <summary> Обработка кнопки удаления </summary>
 	private void buttonDelete_Click (object sender, EventArgs e) => s_journal.RemovePlan(this.Plan);
@@ -65,5 +65,4 @@ public partial class UserControlPlan : UserControl
 			}
 		}
 	}
-
 }
