@@ -1,4 +1,6 @@
 using Electives;
+using System.Diagnostics;
+using WinFormsControlLibraryJournal;
 
 namespace Interface;
 
@@ -13,8 +15,8 @@ public partial class FormMain : Form
 	{
 		this.InitializeComponent();
 
-		Journal.Get.PlanAdded += this.ItemAdded;
-		Journal.Get.PlanRemoved += this.ItemRemoved;
+		Journal.Get.PlanAdded += this.PlanAdded;
+		Journal.Get.PlanRemoved += this.PlanRemoved;
 
 		Journal.Get.StudentAdded += this.ItemAdded;
 		Journal.Get.StudentRemoved += this.ItemRemoved;
@@ -41,7 +43,6 @@ public partial class FormMain : Form
 	{
 		_ = sender switch
 		{
-			Electives.Plan => this.listViewPlans.Items.Add(CreatePlanListViewItem((Electives.Plan)sender)),
 			Electives.Student => this.listViewStudents.Items.Add(CreateStudentListViewItem((Electives.Student)sender)),
 			Electives.Class => this.listViewClasses.Items.Add(CreateClassListViewItem((Electives.Class)sender)),
 
@@ -50,7 +51,7 @@ public partial class FormMain : Form
 		};
 	}
 
-	/// <summary> Удаление элемента элемента из соответствующего списка формы </summary>
+	/// <summary> Удаление элемента из соответствующего списка формы </summary>
 	/// <param name="sender">Удаляемый элемент</param>
 	/// <param name="e"></param>
 	/// <exception cref="ArgumentNullException">При sender null</exception>
@@ -59,7 +60,6 @@ public partial class FormMain : Form
 	{
 		var lv = sender switch
 		{
-			Electives.Plan => this.listViewPlans,
 			Electives.Student => this.listViewStudents,
 			Electives.Class => this.listViewClasses,
 
@@ -72,5 +72,38 @@ public partial class FormMain : Form
 				lv.Items.RemoveAt(i);
 			}
 		}
+	}
+
+	/// <summary> Удаление плана из соответствующего списка формы </summary>
+	/// <param name="sender">Удаляемый план </param>
+	/// <param name="e"></param>
+	/// <exception cref="ArgumentNullException">При sender null</exception>
+	/// <exception cref="InvalidDataException">При sender неправильного типа</exception>
+	private void PlanRemoved (object? sender, EventArgs e)
+	{
+		var oldPlan = sender as Electives.Plan 
+			?? throw new InvalidDataException("FormMain.PlanAdded: sender is invalid");
+
+		foreach (var item in tabPagePlans.Controls) {
+			var ucPlan = item as UserControlPlan;
+			Debug.Assert(ucPlan is not null);
+
+			if (oldPlan == ucPlan.Plan) {
+				tabPagePlans.Controls.Remove(ucPlan);
+			}
+		}
+	}
+
+	/// <summary> Добавление нового плана в список формы </summary>
+	/// <param name="sender"> Новый план </param>
+	/// <param name="e"></param>
+	/// <exception cref="ArgumentNullException">При sender null</exception>
+	/// <exception cref="InvalidDataException">При sender неправильного типа</exception>
+	private void PlanAdded (object? sender, EventArgs e)
+	{
+		var newPlan = sender as Electives.Plan 
+			?? throw new InvalidDataException("FormMain.PlanAdded: sender is invalid");
+
+		tabPagePlans.Controls.Add(new UserControlPlan(newPlan){ Dock = DockStyle.Top });
 	}
 }

@@ -54,15 +54,10 @@
 			this.labsHeader = new ColumnHeader();
 			this.practicesHeader = new ColumnHeader();
 			this.tabPagePlans = new TabPage();
-			this.listViewPlans = new ListView();
-			this.planStudentHeader = new ColumnHeader();
-			this.planClassHeader = new ColumnHeader();
-			this.planMarkHeader = new ColumnHeader();
 			this.menuStrip1.SuspendLayout();
 			this.tabControlMain.SuspendLayout();
 			this.tabPageStudents.SuspendLayout();
 			this.tabPageClasses.SuspendLayout();
-			this.tabPagePlans.SuspendLayout();
 			this.SuspendLayout();
 			// 
 			// menuStrip1
@@ -260,7 +255,6 @@
 			// 
 			// tabPagePlans
 			// 
-			this.tabPagePlans.Controls.Add(this.listViewPlans);
 			this.tabPagePlans.Location = new Point(4, 24);
 			this.tabPagePlans.Name = "tabPagePlans";
 			this.tabPagePlans.Padding = new Padding(3);
@@ -268,35 +262,6 @@
 			this.tabPagePlans.TabIndex = 2;
 			this.tabPagePlans.Text = "Планы";
 			this.tabPagePlans.UseVisualStyleBackColor = true;
-			// 
-			// listViewPlans
-			// 
-			this.listViewPlans.Columns.AddRange(new ColumnHeader[] { this.planStudentHeader, this.planClassHeader, this.planMarkHeader });
-			this.listViewPlans.Dock = DockStyle.Fill;
-			this.listViewPlans.FullRowSelect = true;
-			this.listViewPlans.Location = new Point(3, 3);
-			this.listViewPlans.MultiSelect = false;
-			this.listViewPlans.Name = "listViewPlans";
-			this.listViewPlans.Size = new Size(786, 392);
-			this.listViewPlans.TabIndex = 0;
-			this.listViewPlans.UseCompatibleStateImageBehavior = false;
-			this.listViewPlans.View = View.Details;
-			this.listViewPlans.KeyUp += this.listViewPlans_KeyUp;
-			this.listViewPlans.MouseDoubleClick += this.listViewPlans_MouseDoubleClick;
-			// 
-			// planStudentHeader
-			// 
-			this.planStudentHeader.Text = "Студент";
-			this.planStudentHeader.Width = 100;
-			// 
-			// planClassHeader
-			// 
-			this.planClassHeader.Text = "Предмет";
-			this.planClassHeader.Width = 80;
-			// 
-			// planMarkHeader
-			// 
-			this.planMarkHeader.Text = "Оценка";
 			// 
 			// FormMain
 			// 
@@ -313,7 +278,6 @@
 			this.tabControlMain.ResumeLayout(false);
 			this.tabPageStudents.ResumeLayout(false);
 			this.tabPageClasses.ResumeLayout(false);
-			this.tabPagePlans.ResumeLayout(false);
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
@@ -337,7 +301,6 @@
 		private ToolStripMenuItem ToolStripMenuItemAddPlan;
 		private ToolStripMenuItem ToolStripMenuItemEditPlan;
 		private ListView listViewClasses;
-		private ListView listViewPlans;
 		private ColumnHeader surnameHeader;
 		private ColumnHeader nameHeader;
 		private ColumnHeader patronimHeader;
@@ -348,8 +311,5 @@
 		private ColumnHeader lectionsHeader;
 		private ColumnHeader labsHeader;
 		private ColumnHeader practicesHeader;
-		private ColumnHeader planStudentHeader;
-		private ColumnHeader planClassHeader;
-		private ColumnHeader planMarkHeader;
 	}
 }

@@ -1,5 +1,6 @@
 ﻿using Electives;
 using System.Diagnostics;
+using WinFormsControlLibraryJournal;
 
 namespace Interface;
 
@@ -12,36 +13,15 @@ public partial class FormMain : Form
 	/// <summary> Обработчик редактирования плана </summary>
 	private void PlanEditStripMenuItem_Click (object sender, EventArgs e)
 	{
-		if (listViewPlans.SelectedItems.Count <= 0) {
-			MessageBox.Show("Не выбран редактируемый элемент");
-			return;
-		}
-		if (listViewPlans.SelectedItems[0].Tag is not Electives.Plan origPlan) {
-			MessageBox.Show("selected list item is not plan");
-			return;
-		}
+		foreach (var item in tabPagePlans.Controls) {
+			var ucPlan = item as UserControlPlan;
+			Debug.Assert(ucPlan != null);
 
-		this.AddOrEditPlan(origPlan);
-	}
-
-	/// <summary> Обработчик редактирования плана по двойному нажатию </summary>
-	/// <param name="sender"> Список планов в форме </param>
-	/// <param name="e"> Параметры мыши </param>
-	private void listViewPlans_MouseDoubleClick (object sender, MouseEventArgs e)
-	{
-		if (e.Button != MouseButtons.Left) {
-			return;
+			if (ucPlan.Selected){
+				this.AddOrEditPlan(ucPlan.Plan);
+			}
 		}
-		if (sender is not ListView list) {
-			MessageBox.Show("sender is not ListView or null");
-			return;
-		}
-		if (list.SelectedItems[0].Tag is not Electives.Plan origPlan) {
-			MessageBox.Show("selected list item is not plan");
-			return;
-		}
-
-		this.AddOrEditPlan(origPlan);
+		MessageBox.Show("Не выбран редактируемый элемент!");
 	}
 
 	/// <summary>
@@ -81,43 +61,5 @@ public partial class FormMain : Form
 				"Ошибка"
 			);
 		}
-	}
-
-	/// <summary> Вспомогательная функция для создания элемента списка планов из данного плана </summary>
-	/// <param name="plan">План</param>
-	/// <returns>Элемент списка планов для ListView</returns>
-	private static ListViewItem CreatePlanListViewItem (Electives.Plan plan)
-	{
-		ListViewItem item = new() { Tag = plan, Text = plan.Student.ToString() };
-
-		item.SubItems.Add(plan.Class.ToString());
-		item.SubItems.Add(plan.Mark.ToString());
-
-		return item;
-	}
-
-	/// <summary> Ивент для нажатия на клавишу Delete в окне планов </summary>
-	/// <param name="sender">ListView с планами</param>
-	/// <param name="e">Нажатая клавиша</param>
-	/// <exception cref="InvalidCastException">При элементе e, отличном от ListVIew</exception>
-	/// <exception cref="NullReferenceException">Если Tag выбранного элемента не Electives.Plan</exception>
-	private void listViewPlans_KeyUp (object sender, KeyEventArgs e)
-	{
-		if (e.KeyCode != Keys.Delete) {
-			return;
-		}
-
-		var lvPlans = sender as ListView ?? throw new InvalidCastException("listViewPlans_KeyUp sender must be ListView");
-		if (lvPlans.SelectedItems.Count <= 0) {
-			return;
-		}
-		Debug.Assert(lvPlans.SelectedItems.Count == 1);
-
-		var plan = lvPlans.SelectedItems[0].Tag as Electives.Plan ?? throw new NullReferenceException { };
-		if (VerifyDeletion(plan.ToString()) != DialogResult.Yes) {
-			return;
-		}
-
-		Journal.Get.RemovePlan(plan);
 	}
 }
