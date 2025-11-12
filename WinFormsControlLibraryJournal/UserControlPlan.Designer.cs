@@ -45,10 +45,10 @@
 			// textBoxStudent
 			// 
 			this.textBoxStudent.Dock = DockStyle.Fill;
-			this.textBoxStudent.Location = new Point(66, 3);
+			this.textBoxStudent.Location = new Point(67, 3);
 			this.textBoxStudent.Name = "textBoxStudent";
 			this.textBoxStudent.ReadOnly = true;
-			this.textBoxStudent.Size = new Size(525, 23);
+			this.textBoxStudent.Size = new Size(524, 23);
 			this.textBoxStudent.TabIndex = 1;
 			// 
 			// labelClass
@@ -63,16 +63,16 @@
 			// textBoxClass
 			// 
 			this.textBoxClass.Dock = DockStyle.Fill;
-			this.textBoxClass.Location = new Point(64, 3);
+			this.textBoxClass.Location = new Point(67, 3);
 			this.textBoxClass.Name = "textBoxClass";
 			this.textBoxClass.ReadOnly = true;
-			this.textBoxClass.Size = new Size(336, 23);
+			this.textBoxClass.Size = new Size(334, 23);
 			this.textBoxClass.TabIndex = 0;
 			// 
 			// textBoxMark
 			// 
 			this.textBoxMark.Dock = DockStyle.Fill;
-			this.textBoxMark.Location = new Point(461, 3);
+			this.textBoxMark.Location = new Point(462, 3);
 			this.textBoxMark.Name = "textBoxMark";
 			this.textBoxMark.ReadOnly = true;
 			this.textBoxMark.Size = new Size(60, 23);
@@ -81,7 +81,7 @@
 			// labelMark
 			// 
 			this.labelMark.AutoSize = true;
-			this.labelMark.Location = new Point(406, 0);
+			this.labelMark.Location = new Point(407, 0);
 			this.labelMark.Name = "labelMark";
 			this.labelMark.Size = new Size(48, 15);
 			this.labelMark.TabIndex = 1;
@@ -89,9 +89,9 @@
 			// 
 			// buttonDelete
 			// 
-			this.buttonDelete.Location = new Point(527, 3);
+			this.buttonDelete.Location = new Point(528, 3);
 			this.buttonDelete.Name = "buttonDelete";
-			this.buttonDelete.Size = new Size(64, 22);
+			this.buttonDelete.Size = new Size(63, 22);
 			this.buttonDelete.TabIndex = 0;
 			this.buttonDelete.Text = "Удалить";
 			this.buttonDelete.UseVisualStyleBackColor = true;
@@ -103,7 +103,7 @@
 			this.labelStudent.Dock = DockStyle.Fill;
 			this.labelStudent.Location = new Point(3, 0);
 			this.labelStudent.Name = "labelStudent";
-			this.labelStudent.Size = new Size(57, 29);
+			this.labelStudent.Size = new Size(58, 29);
 			this.labelStudent.TabIndex = 0;
 			this.labelStudent.Text = "Студент";
 			// 
@@ -125,23 +125,23 @@
 			// tableLayoutPanel2
 			// 
 			this.tableLayoutPanel2.ColumnCount = 2;
-			this.tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10.606061F));
-			this.tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 89.3939362F));
+			this.tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 64F));
+			this.tableLayoutPanel2.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
 			this.tableLayoutPanel2.Controls.Add(this.labelStudent, 0, 0);
 			this.tableLayoutPanel2.Controls.Add(this.textBoxStudent, 1, 0);
 			this.tableLayoutPanel2.Dock = DockStyle.Fill;
 			this.tableLayoutPanel2.Location = new Point(3, 3);
 			this.tableLayoutPanel2.Name = "tableLayoutPanel2";
 			this.tableLayoutPanel2.RowCount = 1;
-			this.tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+			this.tableLayoutPanel2.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
 			this.tableLayoutPanel2.Size = new Size(594, 29);
 			this.tableLayoutPanel2.TabIndex = 0;
 			// 
 			// tableLayoutPanel3
 			// 
 			this.tableLayoutPanel3.ColumnCount = 5;
-			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 15.1364765F));
-			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 84.8635254F));
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 64F));
+			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
 			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 55F));
 			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 66F));
 			this.tableLayoutPanel3.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 69F));
@@ -154,7 +154,7 @@
 			this.tableLayoutPanel3.Location = new Point(3, 38);
 			this.tableLayoutPanel3.Name = "tableLayoutPanel3";
 			this.tableLayoutPanel3.RowCount = 1;
-			this.tableLayoutPanel3.RowStyles.Add(new RowStyle(SizeType.Percent, 50F));
+			this.tableLayoutPanel3.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
 			this.tableLayoutPanel3.Size = new Size(594, 28);
 			this.tableLayoutPanel3.TabIndex = 1;
 			// 
