@@ -31,11 +31,11 @@
 			this.textBoxStudent = new TextBox();
 			this.labelStudent = new Label();
 			this.splitContainerLeftRight = new SplitContainer();
+			this.labelClass = new Label();
+			this.textBoxClass = new TextBox();
 			this.textBoxMark = new TextBox();
 			this.labelMark = new Label();
 			this.buttonDelete = new Button();
-			this.textBoxClass = new TextBox();
-			this.labelClass = new Label();
 			((System.ComponentModel.ISupportInitialize)this.splitContainerTopBottom).BeginInit();
 			this.splitContainerTopBottom.Panel1.SuspendLayout();
 			this.splitContainerTopBottom.Panel2.SuspendLayout();
@@ -103,6 +103,23 @@
 			this.splitContainerLeftRight.SplitterDistance = 555;
 			this.splitContainerLeftRight.TabIndex = 0;
 			// 
+			// labelClass
+			// 
+			this.labelClass.AutoSize = true;
+			this.labelClass.Location = new Point(3, 6);
+			this.labelClass.Name = "labelClass";
+			this.labelClass.Size = new Size(55, 15);
+			this.labelClass.TabIndex = 2;
+			this.labelClass.Text = "Предмет";
+			// 
+			// textBoxClass
+			// 
+			this.textBoxClass.Location = new Point(59, 4);
+			this.textBoxClass.Name = "textBoxClass";
+			this.textBoxClass.ReadOnly = true;
+			this.textBoxClass.Size = new Size(493, 23);
+			this.textBoxClass.TabIndex = 0;
+			// 
 			// textBoxMark
 			// 
 			this.textBoxMark.Location = new Point(59, 3);
@@ -128,23 +145,7 @@
 			this.buttonDelete.TabIndex = 0;
 			this.buttonDelete.Text = "Удалить";
 			this.buttonDelete.UseVisualStyleBackColor = true;
-			// 
-			// textBoxClass
-			// 
-			this.textBoxClass.Location = new Point(59, 4);
-			this.textBoxClass.Name = "textBoxClass";
-			this.textBoxClass.ReadOnly = true;
-			this.textBoxClass.Size = new Size(493, 23);
-			this.textBoxClass.TabIndex = 0;
-			// 
-			// labelClass
-			// 
-			this.labelClass.AutoSize = true;
-			this.labelClass.Location = new Point(3, 6);
-			this.labelClass.Name = "labelClass";
-			this.labelClass.Size = new Size(55, 15);
-			this.labelClass.TabIndex = 2;
-			this.labelClass.Text = "Предмет";
+			this.buttonDelete.Click += this.buttonDelete_Click;
 			// 
 			// UserControlPlan
 			// 
@@ -153,6 +154,8 @@
 			this.Controls.Add(this.splitContainerTopBottom);
 			this.Name = "UserControlPlan";
 			this.Size = new Size(800, 68);
+			this.Load += this.UserControlPlan_Load;
+			this.MouseClick += this.UserControlPlan_MouseClick;
 			this.splitContainerTopBottom.Panel1.ResumeLayout(false);
 			this.splitContainerTopBottom.Panel1.PerformLayout();
 			this.splitContainerTopBottom.Panel2.ResumeLayout(false);

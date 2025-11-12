@@ -1,7 +1,69 @@
-﻿namespace WinFormsControlLibraryJournal;
+﻿using System.Diagnostics;
 
+namespace WinFormsControlLibraryJournal;
+
+//todo: обработка нажатия
+//todo: разъезд элементов
 public partial class UserControlPlan : UserControl
 {
-	private readonly Electives.Journal _journal = Electives.Journal.Get;
-	public UserControlPlan () => this.InitializeComponent();
+	private static readonly Electives.Journal s_journal = Electives.Journal.Get;
+
+	/// <summary> План данного элемента </summary>
+	public Electives.Plan Plan { get; init; }
+
+	/// <summary> Конструктор элемента </summary>
+	/// <param name="plan">Учебный план</param>
+	public UserControlPlan (Electives.Plan plan)
+	{
+		this.InitializeComponent();
+		this.Plan = plan;
+	}
+
+	private bool _selected = false;
+
+	/// <summary> Обработка нажатия по элементу </summary>
+	private void UserControlPlan_MouseClick (object sender, MouseEventArgs e) => this.Selected = true;
+
+	/// <summary> Обработка кнопки удаления </summary>
+	private void buttonDelete_Click (object sender, EventArgs e) => s_journal.RemovePlan(this.Plan);
+
+	/// <summary> Ивент, выполняемый по появлению пункта </summary>
+	private void UserControlPlan_Load (object sender, EventArgs e)
+	{
+		this.textBoxClass.Text = this.Plan.Class.ToString();
+		this.textBoxMark.Text = this.Plan.Mark.ToString();
+		this.textBoxStudent.Text = this.Plan.Student.ToString();
+	}
+
+	/// <summary>
+	/// Геттер/сеттер выделения пункта
+	/// </summary>
+	public bool Selected
+	{
+		get => _selected;
+		set
+		{
+			this.CleanSelections();
+			this._selected = value;
+			this.BackColor = (value)
+				? Color.CornflowerBlue
+				: DefaultBackColor;
+		}
+	}
+
+	/// <summary> Снятие выделения со всех элементов </summary>
+	private void CleanSelections ()
+	{
+		var controls = this.Parent?.Controls;
+		Debug.Assert(controls != null);
+
+		foreach (var control in controls) {
+			var ucPlan = control as UserControlPlan;
+			Debug.Assert(ucPlan != null);
+			if (this != ucPlan) {
+				ucPlan.Selected = false;
+			}
+		}
+	}
+
 }
