@@ -59,9 +59,7 @@ public partial class UserControlPlan : UserControl
 		{
 			this.CleanSelections();
 			this._selected = value;
-			this.BackColor = (value)
-				? Color.CornflowerBlue
-				: DefaultBackColor;
+			this.BackColor = Color.CornflowerBlue;
 		}
 	}
 
@@ -74,9 +72,9 @@ public partial class UserControlPlan : UserControl
 		foreach (var control in controls) {
 			var ucPlan = control as UserControlPlan;
 			Debug.Assert(ucPlan != null);
-			if (this != ucPlan) {
-				ucPlan.Selected = false;
-			}
+
+			ucPlan._selected = false;
+			ucPlan.BackColor = DefaultBackColor;
 		}
 	}
 }

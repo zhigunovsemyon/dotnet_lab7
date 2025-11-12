@@ -50,6 +50,7 @@
 			this.textBoxStudent.ReadOnly = true;
 			this.textBoxStudent.Size = new Size(523, 23);
 			this.textBoxStudent.TabIndex = 1;
+			this.textBoxStudent.Click += this.UserControlPlan_Click;
 			// 
 			// labelClass
 			// 
@@ -59,6 +60,7 @@
 			this.labelClass.Size = new Size(55, 15);
 			this.labelClass.TabIndex = 2;
 			this.labelClass.Text = "Предмет";
+			this.labelClass.Click += this.UserControlPlan_Click;
 			// 
 			// textBoxClass
 			// 
@@ -68,6 +70,7 @@
 			this.textBoxClass.ReadOnly = true;
 			this.textBoxClass.Size = new Size(333, 23);
 			this.textBoxClass.TabIndex = 0;
+			this.textBoxClass.Click += this.UserControlPlan_Click;
 			// 
 			// textBoxMark
 			// 
@@ -77,6 +80,7 @@
 			this.textBoxMark.ReadOnly = true;
 			this.textBoxMark.Size = new Size(60, 23);
 			this.textBoxMark.TabIndex = 2;
+			this.textBoxMark.Click += this.UserControlPlan_Click;
 			// 
 			// labelMark
 			// 
@@ -86,6 +90,7 @@
 			this.labelMark.Size = new Size(48, 15);
 			this.labelMark.TabIndex = 1;
 			this.labelMark.Text = "Оценка";
+			this.labelMark.Click += this.UserControlPlan_Click;
 			// 
 			// buttonDelete
 			// 
@@ -106,6 +111,7 @@
 			this.labelStudent.Size = new Size(58, 28);
 			this.labelStudent.TabIndex = 0;
 			this.labelStudent.Text = "Студент";
+			this.labelStudent.Click += this.UserControlPlan_Click;
 			// 
 			// tableLayoutPanelGlob
 			// 
@@ -122,6 +128,7 @@
 			this.tableLayoutPanelGlob.RowStyles.Add(new RowStyle(SizeType.Percent, 49.0196075F));
 			this.tableLayoutPanelGlob.Size = new Size(603, 73);
 			this.tableLayoutPanelGlob.TabIndex = 3;
+			this.tableLayoutPanelGlob.Click += this.UserControlPlan_Click;
 			// 
 			// tableLayoutPanelTop
 			// 
@@ -137,6 +144,7 @@
 			this.tableLayoutPanelTop.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
 			this.tableLayoutPanelTop.Size = new Size(593, 28);
 			this.tableLayoutPanelTop.TabIndex = 0;
+			this.tableLayoutPanelTop.Click += this.UserControlPlan_Click;
 			// 
 			// tableLayoutPanelBottom
 			// 
@@ -158,6 +166,7 @@
 			this.tableLayoutPanelBottom.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
 			this.tableLayoutPanelBottom.Size = new Size(593, 27);
 			this.tableLayoutPanelBottom.TabIndex = 1;
+			this.tableLayoutPanelBottom.Click += this.UserControlPlan_Click;
 			// 
 			// UserControlPlan
 			// 
