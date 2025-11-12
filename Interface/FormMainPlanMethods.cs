@@ -19,6 +19,7 @@ public partial class FormMain : Form
 
 			if (ucPlan.Selected){
 				this.AddOrEditPlan(ucPlan.Plan);
+				return;
 			}
 		}
 		MessageBox.Show("Не выбран редактируемый элемент!");
